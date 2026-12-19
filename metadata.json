@@ -1,0 +1,6 @@
+{
+  "name": "Aisha & Huzaifa — 3D Baraat Invitation",
+  "description": "A continuous, interactive 3D wedding invitation journey through the royal Baraat aisle, floral moon-gate, Joota Chupai stage, procession promenade, and starlit RSVP pavilion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
