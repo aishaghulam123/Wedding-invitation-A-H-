@@ -10,10 +10,10 @@ export function downloadWeddingIcs(): void {
     'PRODID:-//Aisha and Huzaifa//Baraat 3D Invitation//EN',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
-    'UID:aisha-huzaifa-baraat-2026@baraat.invite',
-    'DTSTAMP:20261201T120000Z',
-    'DTSTART:20261226T150000Z',
-    'DTEND:20261226T190000Z',
+    'UID:aisha-huzaifa-baraat-2027@baraat.invite',
+    'DTSTAMP:20271201T120000Z',
+    'DTSTART:20271226T150000Z',
+    'DTEND:20271226T190000Z',
     `SUMMARY:Baraat of ${WEDDING_CONFIG.brideFirst} & ${WEDDING_CONFIG.groomFirst}`,
     `LOCATION:${WEDDING_CONFIG.venueName}, ${WEDDING_CONFIG.venueAddress}`,
     `DESCRIPTION:With the blessings of Allah, ${WEDDING_CONFIG.brideParents} invite you to the Baraat of ${WEDDING_CONFIG.brideFull} with ${WEDDING_CONFIG.groomFull}.`,
@@ -25,7 +25,7 @@ export function downloadWeddingIcs(): void {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'Aisha-Huzaifa-Baraat-2026.ics';
+  link.download = 'Aisha-Huzaifa-Baraat-2027.ics';
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
